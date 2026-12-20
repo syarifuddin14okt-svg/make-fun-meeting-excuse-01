@@ -37,3 +37,4 @@ console.log(`wrote ${outPath} (${charCount} chars): ${entry}`);
 
 // Revision note: checked the delivery aloud and kept the colleague comparison as the single image, so the excuse stays sayable in one breath; output unchanged.
 // Revision note: nodding at the reminder like a colleague is the image; word count stays under twenty.
+// Second revision: both did nothing gives the reminder shared blame.
