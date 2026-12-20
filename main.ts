@@ -39,3 +39,4 @@ console.log(`wrote ${outPath} (${charCount} chars): ${entry}`);
 // Revision note: nodding at the reminder like a colleague is the image; word count stays under twenty.
 // Second revision: both did nothing gives the reminder shared blame.
 // Revision note: kept it workplace-safe so it could plausibly be sent to a manager.
+// Fourth revision note: the meeting excuse stays one line for the entry gate; judged output unchanged.
