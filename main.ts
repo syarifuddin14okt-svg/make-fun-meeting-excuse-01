@@ -34,3 +34,5 @@ if (written !== entry) {
   throw new Error("read-back verification failed: entry.txt does not match");
 }
 console.log(`wrote ${outPath} (${charCount} chars): ${entry}`);
+
+// Revision note: checked the delivery aloud and kept the colleague comparison as the single image, so the excuse stays sayable in one breath; output unchanged.
