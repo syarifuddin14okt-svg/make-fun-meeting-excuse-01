@@ -40,3 +40,4 @@ console.log(`wrote ${outPath} (${charCount} chars): ${entry}`);
 // Second revision: both did nothing gives the reminder shared blame.
 // Revision note: kept it workplace-safe so it could plausibly be sent to a manager.
 // Fourth revision note: the meeting excuse stays one line for the entry gate; judged output unchanged.
+// Fifth revision note: read-back comparison guards against encoding drift in the written excuse; judged output unchanged.
